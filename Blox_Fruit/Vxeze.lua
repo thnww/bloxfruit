@@ -1,3 +1,4 @@
+--[ dsc.gg/thncommunity
 local LocalPlayer = game.Players.LocalPlayer
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
