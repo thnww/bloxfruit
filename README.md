@@ -1,1 +1,1 @@
-# Thank you for using >_
+# Chả có gì hay 
