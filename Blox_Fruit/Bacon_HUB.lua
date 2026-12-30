@@ -1,3 +1,4 @@
+--[ dsc.gg/thncommunity
 pcall(function()
     loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BaconHub/hack/refs/heads/main/Moduel/Notify.lua"))()
 end)
