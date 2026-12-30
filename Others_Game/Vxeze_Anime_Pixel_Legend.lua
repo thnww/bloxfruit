@@ -1,3 +1,4 @@
+--[ https://discord.com/channels/1548322640236908568/1552961403826999367/1587814752359424246
 local function fn()
 	local ReplicatedStorage, RunService, TeleportService, HttpService, CoreGui, localPlayer, genv, vxezeAPLToken, v
 	local fn2, fn3, fn4, remotes, tbl
