@@ -1,4 +1,4 @@
---// dsc thienhuynhngoc
+--[ dsc.gg/thncommunity
 while true do
 	wait()
 
