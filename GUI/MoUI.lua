@@ -1,3 +1,4 @@
+--[ dsc.gg/thncommunity
 if game:GetService("CoreGui"):FindFirstChild("Kenei") then
     game:GetService("CoreGui"):FindFirstChild("Kenei"):Destroy()
 end
