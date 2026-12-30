@@ -1,4 +1,4 @@
--- Blox fruits
+--[ dsc.gg/thncommunity
 print("✅ Security verification passed. Loading Night HubDev...")
 if game.PlaceId == 2753915549 then
 	World1 = true;
