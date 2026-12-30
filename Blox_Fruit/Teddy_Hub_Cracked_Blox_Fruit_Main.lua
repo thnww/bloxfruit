@@ -1,3 +1,4 @@
+--[ dsc.gg/thncommunity
 local M = {}
 if getgenv().LoadScript then
 	print("[Teddy Hub] Script is already running")
