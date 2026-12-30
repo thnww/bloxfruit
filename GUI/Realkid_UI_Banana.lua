@@ -1,4 +1,4 @@
-
+--[ dsc.gg/thncommunity
 if getgenv().Nousigi then 
 	if game.CoreGui:FindFirstChild("Nousigi Hub GUI") then
 		for i, v in ipairs(game.CoreGui:GetChildren()) do
