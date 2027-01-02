@@ -1,7 +1,4 @@
---[[untitled boxing game auto né tránh 
-bản  thử nghiệm vì chưa dump được game!!!]] 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/SBeZ-Real/sostest/refs/heads/main/ubgtestscript"))()
---[[ local player = game.Players.LocalPlayer
+local player = game.Players.LocalPlayer
 local RS = game.RunService
 local ReplicatedStorage = game.ReplicatedStorage
 
